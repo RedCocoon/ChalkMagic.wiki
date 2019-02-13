@@ -1,1 +1,7 @@
-Welcome to the ChalkMagic wiki!
+[Day 00]
+
+I guess I will start writing a dairy to document my life. I just found a manuscript that contains something about magic that no one ever knew! Except for the ancient people of course...
+
+One day, just maybe, this dairy will became famous after I died if I can figure this magic out! Or not, I don't know.
+
+Funny that it says [Day 00] here, when [Day 01] will be written immediately after this. This is just a front page, so I've made it [Day 00].   
