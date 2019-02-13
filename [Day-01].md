@@ -1,6 +1,6 @@
 [Day 01]
 
-This marks the beginning of my experiment. I hope that I will be able to find some new knowledge about magic, if it exists, that is.
+This marks the beginning of my experiments. I hope that I will be able to find some new knowledge about magic, if it exists, that is.
 
 I've read somewhere on a manuscript, that if you combine some material with some other material and then infuse it with other materials... that you can create a **"chalk"** that contains **magical capabilities**. I certainly have my doubts as the detailed instructions are missing from that manuscript.
 
