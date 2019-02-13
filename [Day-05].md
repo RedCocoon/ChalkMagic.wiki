@@ -1,5 +1,5 @@
 [Day 05]
 
 I've received the 10 manuscripts and transported them back home safe and sounded. I
-
-_Yang telah menerima manuskrip saya, saya tidak ada masa yang lama... Jadi saya akan menulis dengan ringkas... Melihat perkataan yany_
+K16
+_Oqdw jubqx cuduhycq cqdkiahyf iqoq, iqoq jytqa qtq cqiq oqdw bqcq... Zqty iqoq qaqd cudkbyi tudwqd hydwaqi... Cubyxqj fuhaqjqqd oqdo_
