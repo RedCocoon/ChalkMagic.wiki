@@ -1,13 +1,4 @@
-[Day 00]
-
-I guess I will start writing a dairy to document my life. I just found a manuscript that contains something about magic that no one ever knew! Except for the ancient people of course...
-
-One day, just maybe, this dairy will became famous after I died if I can figure this magic out! Or not, I don't know.
-
-Funny that it says [Day 00] here, when [Day 01] will be written immediately after this. This is just a front page, so I've made it [Day 00].   
-
-==========================
-4th wall breaker
-==========================
-This is not the finalized dairy, things will definitely change. But this is the style that it will have.
-The recipes for stuffs might not be 100% accurate that reflects what I wanted to do, just that I don't have any idea right now.
+March 12th 1860
+	I just got the idea to write a diary on my journey of me discovering some ancient powers. If everything works out as expected, I think this diary will became famous, I Hope, at least. 
+	This, if it was like what I thought it was, would be revolutionary for mankind. Or it could just turns out to be nothing. Like all those other things I’ve found during the excavation that makes me so excited.
+ 
