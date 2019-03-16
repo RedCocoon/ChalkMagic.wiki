@@ -1,0 +1,11 @@
+March 14th 1962
+
+Today I woke up earlier than usual. I'm not sure why. I decided to take a walk before I get to work. Is it because it was early? The wind on the street is colder than normal. This wind came from the same direction as that wind last night. The street is so quite unlike in the afternoon. There isn't anything much to see so I went back home and sliced one of the baguette that I bought yesterday into third and ate one of the slices.
+
+There is still some time before I have to go to work. So I sat in front of a table in my room and took a look at the "manuscripts" that I've found. I wonder, if it was really some ancient manuscripts, or are they just some paper that someone thought it will be funny to bury at an excavation site. I don't know. I just got excited to see a good-as-new paper being dug up, I guess. I haven't thought about the possibility that someone just buried it as a joke. It is too late now, I've bought a new book to write a dairy for this thing. I can't give up now do I? 
+
+While looking at the manuscripts, I began to think, should I report this artifact and brought it back home the proper way? After debating within myself, I've decided to actually get a permit to bring it home. I really don't want my door being knocked and I get knocked out and get locked behind the bars. I went to work. Again, like yesterday, I haven't found anything particularly interesting, beneath the place which I dug out the manuscripts, there was a relatively big sized hole, I almost fell into it, I'm surprised that it did not collapse.
+
+After work, it went into the office. I asked my officer for the permit to bring the manuscripts back to my house for research purpose. They asked to see the manuscripts so I showed them. They began to laugh: "Haha, next time, if you wanted to fake that you've dug out something incredible, don't make it so obviously fake! Look at these papers, it looks so new!" I tried to explain that it was an OOPA, but they just ended up laughing even more. I figured that it was no use talking to them, so i just took them home myself. What a waste of time.
+
+I went home, went into shower, ate a slice of the baguette and collapsed on my bed.
