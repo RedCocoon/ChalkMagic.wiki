@@ -1,6 +1,6 @@
 March 14th 1962
 
-Today I woke up earlier than usual. I'm not sure why. I decided to take a walk before I get to work. Is it because it was early? The wind on the street is colder than normal. This wind came from the same direction as that wind last night. The street is so quite unlike in the afternoon. There isn't anything much to see so I went back home and sliced one of the baguette that I bought yesterday into third and ate one of the slices.
+Today I woke up earlier than usual. I'm not sure why. I decided to take a walk before I get to work. Is it because it was early? The wind on the street is colder than normal. This wind came from the same direction as that wind last night. The street is so quite unlike in the afternoon. There isn't anything much to see so I went back home and sliced one of the baguette that I bought yesterday in half and ate one of the slices.
 
 There is still some time before I have to go to work. So I sat in front of a table in my room and took a look at the "manuscripts" that I've found. I wonder, if it was really some ancient manuscripts, or are they just some paper that someone thought it will be funny to bury at an excavation site. I don't know. I just got excited to see a good-as-new paper being dug up, I guess. I haven't thought about the possibility that someone just buried it as a joke. It is too late now, I've bought a new book to write a dairy for this thing. I can't give up now do I? 
 
